@@ -1,0 +1,96 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: rgba(17, 17, 23, 0.992);
+    color: rgba(237, 243, 243, 0.886);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+header{
+    background-color: rgb(12, 12, 19);
+    position: fixed;
+    top: 0;
+    width: 100%; 
+    height: 150px; 
+}
+h1{
+    font-size: 24px;
+    margin-left: 18px;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+.search{
+    border-radius: 25px;
+    padding: 15px;
+    width: 88%;
+    margin-left: 8px;
+    background-color: rgba(111, 111, 114, 0.356);
+    border: none;
+}
+.search::placeholder{
+    color: rgba(201, 201, 201, 0.553);
+    font-size: 17px;
+    padding-left: 20px;
+}
+.menu{
+    margin-top: 15px;
+    display: flex;
+    justify-content: start;
+    gap: 10px;
+    margin-left: 10px;
+    font-size: 14px;
+}
+.menu span{
+    border: 0.8px solid rgba(255, 255, 255, 0.36);
+    padding: 5px 14px;
+    border-radius: 18px;
+    color: rgba(255, 255, 255, 0.473);
+    
+}
+.body{
+    padding: 20px 2.5px 0px 15px;
+}
+a {
+    text-decoration: none;   
+}
+.addbtn{
+    font-size: 40px;
+    padding: 6px 18px;
+    border-radius: 20px;
+    background: #25D366;
+    border: none;
+    position: fixed;
+    right: 30px;
+    bottom: 90px;
+    font-weight: 450;
+    height: 55px;
+    width: 40px;
+    z-index: 9999;
+    opacity: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+
+}
+footer{
+    position: sticky;
+    bottom: 0px;
+    background-color: rgb(12, 12, 19);
+    padding-top: 25px;
+    height: 50px;
+
+}
+footer button{
+    padding: 10px;
+    margin-left: 14px;
+    border-radius: 20px;
+    margin-right: 7px;
+    border: none;
+    background-color: rgb(12, 12, 19);
+    color: rgba(255, 255, 255, 0.727);
+    font-size: 14px;
+    font-weight: bolder;
+
+}
